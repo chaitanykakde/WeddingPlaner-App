@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    
+    <path
+        android:fillColor="@color/secondary_text"
+        android:pathData="M0,0 L200,0 L200,120 L0,120 Z" />
+    
+    <path
+        android:fillColor="@color/card_surface_background"
+        android:pathData="M70,40 L130,40 L130,50 L70,50 Z" />
+    
+    <path
+        android:fillColor="@color/card_surface_background"
+        android:pathData="M80,60 L120,60 L120,70 L80,70 Z" />
+        
+    <path
+        android:fillColor="@color/primary_accent"
+        android:pathData="M90,25 L110,25 L110,35 L90,35 Z" />
+</vector>

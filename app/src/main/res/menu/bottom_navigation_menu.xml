@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_checklist"
+        android:icon="@drawable/ic_checklist"
+        android:title="@string/checklist" />
+    
+    <item
+        android:id="@+id/nav_venues"
+        android:icon="@drawable/ic_venues"
+        android:title="@string/venues" />
+    
+    <item
+        android:id="@+id/nav_guests"
+        android:icon="@drawable/ic_guests"
+        android:title="@string/guests" />
+    
+    <item
+        android:id="@+id/nav_countdown"
+        android:icon="@drawable/ic_timer"
+        android:title="Countdown" />
+    
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_analytics"
+        android:title="Analytics" />
+</menu>

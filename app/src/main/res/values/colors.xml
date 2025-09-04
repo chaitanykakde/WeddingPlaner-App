@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Enhanced WedPlan Wedding Theme Color Palette -->
+    
+    <!-- Primary Wedding Colors -->
+    <color name="wedding_primary">#D4A574</color>          <!-- Warm Gold -->
+    <color name="wedding_primary_dark">#B8956A</color>     <!-- Darker Gold -->
+    <color name="wedding_primary_light">#E6C4A0</color>    <!-- Light Gold -->
+    
+    <!-- Secondary Wedding Colors -->
+    <color name="wedding_secondary">#F5E6D3</color>        <!-- Champagne -->
+    <color name="wedding_accent">#8B4513</color>           <!-- Saddle Brown -->
+    <color name="wedding_accent_light">#CD853F</color>     <!-- Peru -->
+    
+    <!-- Background Colors -->
+    <color name="wedding_background">#FFFEF7</color>       <!-- Warm White -->
+    <color name="wedding_surface">#FAF7F0</color>          <!-- Cream -->
+    <color name="wedding_card">#FFFFFF</color>             <!-- Pure White -->
+    
+    <!-- Text Colors -->
+    <color name="wedding_text_primary">#3E2723</color>     <!-- Dark Brown -->
+    <color name="wedding_text_secondary">#6D4C41</color>   <!-- Medium Brown -->
+    <color name="wedding_text_hint">#A1887F</color>        <!-- Light Brown -->
+    
+    <!-- Status Colors -->
+    <color name="wedding_success">#4CAF50</color>          <!-- Green -->
+    <color name="wedding_warning">#FF9800</color>          <!-- Orange -->
+    <color name="wedding_error">#F44336</color>            <!-- Red -->
+    
+    <!-- Special Wedding Colors -->
+    <color name="wedding_rose_gold">#E8B4B8</color>        <!-- Rose Gold -->
+    <color name="wedding_blush">#F7CAC9</color>            <!-- Blush Pink -->
+    <color name="wedding_ivory">#FFFFF0</color>            <!-- Ivory -->
+    
+    <!-- System Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Legacy Support (mapped to wedding theme) -->
+    <color name="primary_background">@color/wedding_background</color>
+    <color name="secondary_background">@color/wedding_surface</color>
+    <color name="card_surface_background">@color/wedding_card</color>
+    <color name="primary_text">@color/wedding_text_primary</color>
+    <color name="secondary_text">@color/wedding_text_secondary</color>
+    <color name="hint_text">@color/wedding_text_hint</color>
+    <color name="primary_accent">@color/wedding_primary</color>
+    <color name="primary_accent_pressed">@color/wedding_primary_dark</color>
+    <color name="secondary_accent">@color/wedding_accent_light</color>
+    <color name="accent_alert">@color/wedding_warning</color>
+    <color name="success_color">@color/wedding_success</color>
+    <color name="rose_gold">@color/wedding_rose_gold</color>
+    <color name="blush_pink">@color/wedding_blush</color>
+    <color name="champagne">@color/wedding_secondary</color>
+    <color name="ivory">@color/wedding_ivory</color>
+    
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_selected">@color/wedding_primary</color>
+    <color name="bottom_nav_unselected">@color/wedding_text_hint</color>
+    
+    <!-- Missing colors for compatibility -->
+    <color name="divider_color">@color/wedding_text_hint</color>
+    <color name="gradient_start">@color/wedding_background</color>
+    <color name="gradient_end">@color/wedding_surface</color>
+    <color name="info_color">@color/wedding_primary</color>
+    <color name="primary_accent_light">@color/wedding_primary_light</color>
+    <color name="warning_color">@color/wedding_warning</color>
+    <color name="dusty_rose">@color/wedding_rose_gold</color>
+    
+    <!-- Additional colors for checklist -->
+    <color name="green">#4CAF50</color>
+    <color name="gray_dark">#757575</color>
+    
+</resources>

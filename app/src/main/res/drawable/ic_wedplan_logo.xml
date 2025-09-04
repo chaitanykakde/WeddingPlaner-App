@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="@color/primary_accent"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z" />
+    
+    <!-- Wedding rings -->
+    <path
+        android:fillColor="@color/card_surface_background"
+        android:strokeColor="@color/card_surface_background"
+        android:strokeWidth="2"
+        android:pathData="M45,50 A8,8 0 1,1 45,66 A8,8 0 1,1 45,50 Z" />
+    
+    <path
+        android:fillColor="@color/card_surface_background"
+        android:strokeColor="@color/card_surface_background"
+        android:strokeWidth="2"
+        android:pathData="M65,50 A8,8 0 1,1 65,66 A8,8 0 1,1 65,50 Z" />
+    
+    <!-- Heart symbol -->
+    <path
+        android:fillColor="@color/card_surface_background"
+        android:pathData="M60,75 C55,70 45,65 45,55 C45,50 50,45 55,45 C57,45 60,47 60,47 C60,47 63,45 65,45 C70,45 75,50 75,55 C75,65 65,70 60,75 Z" />
+</vector>
